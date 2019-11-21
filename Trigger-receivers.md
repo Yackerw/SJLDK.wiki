@@ -17,6 +17,7 @@ Utilizes either the Relative Camera, Cutaway Camera, or Camera Coercion componen
 The "Reference" variable points to an object that acts as a reference for the camera rotation, "Transition Time" is how long it takes for the camera to go from its previous state to following the new values, "Position" is how the camera will position itself around the player, "Can Rotate" dictates whether or not the player can rotate the camera while in this mode, and "Normal Relative" will dictate whether or not the camera will rotate with the surface the player is on.
 
 Set the "Reference" variable to nothing and when the trigger is activated it will turn off relative camera instead.
+
 2. Cutaway Camera
 
 The "Reference" variable points to an object that the camera will follow. "Return Reference" is only applicable when "Reference" is set to nothing, it determines which direction the camera will face when it returns to the player. "Transition Time" is how long it takes for the camera to go from its previous state to following the new values. "Face Player" will cause the camera to always look at the player.
@@ -24,6 +25,7 @@ The "Reference" variable points to an object that the camera will follow. "Retur
 Set "Reference" to nothing and when the trigger is activated it will turn off cutaway camera instead, utilizing the "Return Reference" to determine which direction the camera will face when returning to the player.
 
 Known issue: the camera will not follow an animated object as it animates, it will only use its initial position when the trigger is activated. This will be changed in a future update.
+
 3. Camera Coercion
 
 The "Dir" variable indicates which direction on the Y axis for the camera to rotate to. "Strength" will determine how quickly it achieves that rotation.
