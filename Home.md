@@ -1,3 +1,5 @@
 Welcome to the SJLDK wiki!
 
-Currently in development pls don't look (read: I have to figure out how this actually works first)
+Here you will find various information about how to utilize different aspects of the game.
+
+Please contact me if you believe any information here to be missing or lacking.
