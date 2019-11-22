@@ -38,12 +38,15 @@ This will generate a rail system. Upon generating, it will save models to "Rails
 This will generate an auto spline system. These splines don't need to be connected or on the ground; the point detection is effectively 2 dimensional along the player's current surface.
 
 Auto Spline Builder also requires a separate object with trigger collision, tag set to "AutoSpline" and an Auto Spline Start component attached. When the player interacts with this object they will begin on the auto spline path. The variables on this component are as follows:
-* Spline
+
+1. Spline
 
 Set this to the object generate by the auto spline builder that you want the player to follow.
-* Speed
+
+2. Speed
 
 The speed the player will move along the spline.
-* Max Turn
+
+3. Max Turn
 
 This value will affect how fast the player can turn, in degrees per 1/50th of a second.
