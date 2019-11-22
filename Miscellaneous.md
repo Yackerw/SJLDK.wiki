@@ -30,4 +30,4 @@ The minimum speed required for you to be able to jump off the ramp.
 When this is ticked, the player will be unable to input during the ramp.
 
 # Grass
-The Grass Create component will allow you to generate grass in your stage. Define the with and height of the area to generate grass around, and it'll generate it on a surface below the object, relative to its rotation. You can also define a specific layer for it to generate grass on, and will ignore others.
+The "Grass Create" component will allow you to generate grass in your stage. Define the with and height of the area to generate grass around, and it'll generate it on a surface below the object, relative to its rotation. You can also define a specific layer for it to generate grass on, and will ignore others.
