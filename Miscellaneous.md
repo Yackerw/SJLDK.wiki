@@ -18,7 +18,7 @@ Must be tagged "Spring", and have the component "Solid Ramp", values are as foll
 Reference game object for the direction the player will fly in. Uses object's up.  
 * Strength
 
-Force the ramp sends you with
+Force the ramp sends you with.
 * Spring
 
 When this is ticked, it will use spring animations instead of ramp animations.
