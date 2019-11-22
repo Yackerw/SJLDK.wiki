@@ -8,4 +8,4 @@ Objects can be set to sync online by using the "Sync Object" component. Most of 
 You can make the player follow moving objects by simply attaching the "Moving Platform" component to them.
 
 # Sky meshes
-You can create custom sky meshes by assigning an object to layer 12 and centering it around 0,0,0. By default Unity will not let you assign Layer 12, you must create it and give it a name.
+You can create custom sky meshes by assigning the object to layer 12 and centering it around 0,0,0. By default Unity will not let you assign Layer 12, you must create it and give it a name.
