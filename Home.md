@@ -5,7 +5,7 @@ Here you will find various information about how to utilize different aspects of
 Please contact me if you believe any information here to be missing or lacking.
 
 # Before you start
-You will need to download the LDK [here](https://mega.nz/#!d75EkQ6I!06iTRFYxOlTEPGwNUuBj9k5hlNQG5TClgbRbichs7jg)
+You will need to download the LDK [here](https://mega.nz/#!V2ZnmK4R!XbIW1BITlZCmwueEXUi5DU70CUOQCFm71Lb9pm16Esw)
 
 You will also need to use Unity 2018.2.8f1
 
