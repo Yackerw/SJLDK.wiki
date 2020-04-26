@@ -5,6 +5,8 @@ Before building a stage, you always want to go to "Assets/Build Culling Groups" 
 
 You may also desire to build lighting and occlusion culling for the stage, but that is more general Unity stuff that won't be covered here.
 
+You can also adjust where the player goes during the end screen. You just have to create an empty object named EndPoint, and the player will go to it--with the same rotation as well.
+
 # How to get your stage in-game
 To begin, make sure your stage is saved, and you have ran "Build Culling Groups". Once these are done, go to the scene in the project explorer in Unity, and give it an asset bundle. You can find this in the bottom part of the inspector. You can name it what ever you want. Then, you want to go to "Assets/Build Asset Bundles". This will create the asset bundle under the name you gave it in Assets/AssetBundles.
 
